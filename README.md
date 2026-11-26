@@ -87,5 +87,5 @@ NIST SP 800-53 Rev. 5, NIST CSF 2.0, ISO/IEC 27001:2022 Annex A, CIS Controls v8
 
 Abdulqudus Sulaimon
 
-github.com/Otunbagentle
+https://github.com/Otunbagentle
 
