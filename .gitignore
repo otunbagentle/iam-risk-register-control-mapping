@@ -1,0 +1,19 @@
+# PingCastle reports (free edition terms: share screenshots instead)
+ad_hc_*.html
+ad_hc_*.xml
+PingCastle*/
+
+# Archives and VM files
+*.zip
+*.vdi
+*.vbox
+*.ova
+
+# Secrets
+*.pfx
+*.key
+secrets.*
+
+# OS files
+Thumbs.db
+.DS_Store

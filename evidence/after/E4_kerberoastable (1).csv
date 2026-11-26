@@ -1,0 +1,3 @@
+"Name","SamAccountName","ServicePrincipalName","Groups"
+"krbtgt","krbtgt","Microsoft.ActiveDirectory.Management.ADPropertyValueCollection","CN=Denied RODC Password Replication Group,CN=Users,DC=globalcorp,DC=local"
+"svc-sql","svc-sql","Microsoft.ActiveDirectory.Management.ADPropertyValueCollection","CN=Domain Admins,CN=Users,DC=globalcorp,DC=local"
